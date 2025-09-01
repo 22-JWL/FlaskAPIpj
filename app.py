@@ -6,7 +6,7 @@ app = Flask(__name__)
 api = Api(app, version='1.0', title='My first FlaskAPI', description='My first FlaskAPI haha')
 
 
-model = api.model('Model', {'text': fields.String(required=True, description='Text field', nullable=False, default='Hello World!')})
+model = api.model('Model', {'text': fields.String(required=True)})
 @api.route('/hello')
 class HelloWorld(Resource):
     def get(self):
